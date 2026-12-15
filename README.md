@@ -1,2 +1,0 @@
-# Andhika-Wira-D_2042261084
-FISTER EAS
